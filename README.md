@@ -4,7 +4,7 @@
   Replace YOUR_GITHUB_USERNAME with your exact GitHub login.
 -->
 
-<h1 align="center">Hi, I'm Harsh Tiwari 👋</h1>
+<h1 align="center">Hi, I'm Harsh Tiwari </h1>
 
 <h3 align="center">
   CSE (AI/ML) Student | Full-Stack Developer | AI/ML Enthusiast
